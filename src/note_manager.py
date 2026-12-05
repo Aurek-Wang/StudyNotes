@@ -38,6 +38,7 @@ def add_note(title, content):
     save_notes(notes)
 
     print("笔记添加成功！")
+    return note
 
 
 def list_notes():
