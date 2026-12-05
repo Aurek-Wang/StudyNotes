@@ -20,7 +20,14 @@ def main():
 
         if choice == "1":
             title = input("请输入笔记标题：")
-            content = input("请输入笔记内容：")
+            print("请输入笔记内容，回车换行，单独输入 :done 后按回车保存。")
+            lines = []
+            while True:
+                line = input()
+                if line == ":done":
+                    break
+                lines.append(line)
+            content = "\n".join(lines)
             add_note(title, content)
 
         elif choice == "2":
