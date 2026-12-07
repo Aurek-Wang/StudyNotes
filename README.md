@@ -122,3 +122,8 @@ GitHub: "@Aurek-Wang" (https://github.com/Aurek-Wang)
 从一行代码开始，从一个简单的功能出发，在不断学习、实践、反思与迭代中成长。
 
 Keep Learning. Keep Building. Keep Exploring.
+
+## 🗺️ Learning Roadmap
+
+- [长期学习路线](docs/LEARNING_ROADMAP.md)
+- [每周学习周报](docs/weekly/)
